@@ -1,0 +1,4 @@
+interface:
+  display_name: "Requirement Analysis"
+  short_description: "Confirms student needs and interdisciplinary boundaries"
+  default_prompt: "Use $mentor-requirement-analysis to produce the requirement analysis gate."

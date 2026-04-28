@@ -1,0 +1,803 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://internal.example.com/mentor-selection-agent/stage-output.schema.json",
+  "title": "Mentor Selection Stage Output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "case_id",
+    "stage",
+    "status",
+    "inputs",
+    "outputs",
+    "evidence",
+    "risks",
+    "review_items",
+    "next_action"
+  ],
+  "properties": {
+    "case_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "stage": {
+      "enum": [
+        "requirement_analysis",
+        "candidate_pool",
+        "source_evidence",
+        "candidate_selection",
+        "review",
+        "human_review",
+        "workbook",
+        "knowledge_update"
+      ]
+    },
+    "status": {
+      "enum": [
+        "passed",
+        "waiting_human",
+        "needs_revision",
+        "blocked"
+      ]
+    },
+    "inputs": {
+      "type": "object"
+    },
+    "outputs": {
+      "type": "object",
+      "properties": {
+        "candidate_review_rows": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/candidateReviewRow"
+          }
+        },
+        "review_quota_requirements": {
+          "type": "array",
+          "description": "Human-review quota gates. If checked candidates are fewer than required for a region/school/total scope, workbook generation must block and route back to candidate supplementation.",
+          "items": {
+            "$ref": "#/$defs/reviewQuotaRequirement"
+          }
+        },
+        "human_review_quota_shortfalls": {
+          "type": "array",
+          "description": "Quota shortfalls detected after human checkbox submission. Unchecked selected rows are treated as human rejected and cannot satisfy these quotas.",
+          "items": {
+            "$ref": "#/$defs/reviewQuotaShortfall"
+          }
+        },
+        "human_rejected_candidate_ids": {
+          "type": "array",
+          "description": "Previously selected candidate ids that were left unchecked by human review and therefore must not enter final workbook generation.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "recall_coverage": {
+          "$ref": "#/$defs/recallCoverage"
+        },
+        "recall_plan": {
+          "$ref": "#/$defs/recallPlan"
+        }
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/evidenceItem"
+      }
+    },
+    "risks": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/riskItem"
+      }
+    },
+    "review_items": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/reviewItem"
+      }
+    },
+    "next_action": {
+      "type": "object"
+    }
+  },
+  "$defs": {
+    "evidenceItem": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "field",
+        "content_mode",
+        "cell_value",
+        "source_url",
+        "source_excerpt",
+        "checked_at",
+        "confidence"
+      ],
+      "properties": {
+        "field": {
+          "type": "string",
+          "minLength": 1
+        },
+        "content_mode": {
+          "enum": [
+            "verbatim",
+            "normalized_from_source",
+            "reasoned_by_ai"
+          ]
+        },
+        "cell_value": {
+          "type": "string"
+        },
+        "source_url": {
+          "type": "string"
+        },
+        "source_excerpt": {
+          "type": "string"
+        },
+        "checked_at": {
+          "type": "string"
+        },
+        "confidence": {
+          "enum": [
+            "high",
+            "medium",
+            "low"
+          ]
+        }
+      }
+    },
+    "candidateReviewRow": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "candidate_id",
+        "mentor_name",
+        "mentor_homepage_url",
+        "school",
+        "candidate_source",
+        "review_decision"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "review_decision": {
+                "const": "selected"
+              }
+            },
+            "required": [
+              "review_decision"
+            ]
+          },
+          "then": {
+            "required": [
+              "matched_user_terms",
+              "selection_reason",
+              "selection_evidence_fields",
+              "homepage_scope",
+              "homepage_verified"
+            ],
+            "properties": {
+              "matched_user_terms": {
+                "minItems": 1
+              },
+              "selection_reason": {
+                "minLength": 1
+              },
+              "selection_evidence_fields": {
+                "minItems": 1
+              },
+              "homepage_scope": {
+                "not": {
+                  "enum": [
+                    "faculty_directory_page",
+                    "unknown"
+                  ]
+                }
+              },
+              "homepage_verified": {
+                "const": true
+              }
+            }
+          }
+        }
+      ],
+      "properties": {
+        "candidate_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "mentor_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "mentor_homepage_url": {
+          "type": "string",
+          "pattern": "^https?://"
+        },
+        "school": {
+          "type": "string"
+        },
+        "school_name_zh": {
+          "type": "string",
+          "description": "Chinese school name for human review headings and quota checks."
+        },
+        "school_name_en": {
+          "type": "string",
+          "description": "English school name for human review headings and quota checks."
+        },
+        "region": {
+          "type": "string"
+        },
+        "region_name_zh": {
+          "type": "string"
+        },
+        "region_name_en": {
+          "type": "string"
+        },
+        "candidate_source": {
+          "enum": [
+            "source_workbook",
+            "official_surface",
+            "user_seeded",
+            "mixed"
+          ]
+        },
+        "seeded_by_user": {
+          "type": "boolean"
+        },
+        "provided_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "provided_urls": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "review_decision": {
+          "enum": [
+            "selected",
+            "rejected",
+            "deferred",
+            "needs_research"
+          ]
+        },
+        "human_review_checked": {
+          "type": "boolean",
+          "description": "Human checkbox state. Only checked candidates may enter final workbook generation."
+        },
+        "human_review_status": {
+          "enum": [
+            "pending",
+            "approved",
+            "human_rejected"
+          ],
+          "description": "Human review decision layer. This must not overwrite AI review_decision, fit_level, selection_reason, or non_selection_reason."
+        },
+        "human_rejection_reason": {
+          "type": "string",
+          "description": "Optional human rejection reason. If human_review_status is human_rejected and this is empty, render the row as human rejected without a stated reason."
+        },
+        "fit_level": {
+          "enum": [
+            "high",
+            "medium",
+            "low",
+            "unknown"
+          ]
+        },
+        "non_selection_reason": {
+          "type": "string"
+        },
+        "evidence_fields": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "matched_user_terms": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "selection_reason": {
+          "type": "string"
+        },
+        "selection_evidence_fields": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "homepage_scope": {
+          "enum": [
+            "individual_profile",
+            "staff_directory_entry",
+            "publication_profile",
+            "user_provided_page",
+            "user_provided_pdf",
+            "faculty_directory_page",
+            "unknown"
+          ]
+        },
+        "homepage_verified": {
+          "type": "boolean"
+        }
+      }
+    },
+    "reviewQuotaRequirement": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "scope",
+        "min_selected"
+      ],
+      "properties": {
+        "scope": {
+          "enum": [
+            "total",
+            "region",
+            "school"
+          ]
+        },
+        "name": {
+          "type": "string"
+        },
+        "school": {
+          "type": "string"
+        },
+        "school_name_zh": {
+          "type": "string"
+        },
+        "school_name_en": {
+          "type": "string"
+        },
+        "region": {
+          "type": "string"
+        },
+        "region_name_zh": {
+          "type": "string"
+        },
+        "region_name_en": {
+          "type": "string"
+        },
+        "min_selected": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "recallPlan": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "confirmed_user_terms",
+        "allowed_term_variants",
+        "required_surfaces",
+        "required_surfaces_completed",
+        "mentor_level_surfaces_completed",
+        "source_workbook_first",
+        "source_workbook_policy"
+      ],
+      "properties": {
+        "confirmed_user_terms": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "allowed_term_variants": {
+          "type": [
+            "object",
+            "array"
+          ]
+        },
+        "required_surfaces": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "workflow_mode": {
+          "enum": [
+            "fast_workbook",
+            "full_audit"
+          ],
+          "default": "fast_workbook",
+          "description": "Default fast workbook path keeps total-table-first recall and selected official evidence, while full_audit requires the complete per-school recall matrix."
+        },
+        "required_surface_types": {
+          "type": "array",
+          "minItems": 1,
+          "description": "Machine-checkable required recall surfaces for each target school. Generic official_surface is not allowed here.",
+          "items": {
+            "enum": [
+              "source_workbook",
+              "programme_page",
+              "department_page",
+              "faculty_directory",
+              "people_search",
+              "keyword_search",
+              "keyword_search_en",
+              "keyword_search_zh",
+              "supervisor_list",
+              "publication_search",
+              "user_seeded",
+              "other"
+            ]
+          }
+        },
+        "required_surfaces_completed": {
+          "type": "boolean",
+          "description": "Must be true for passed/waiting_human candidate pools. May be false only for blocked/needs_revision outputs that explicitly document recall coverage and restart requirements."
+        },
+        "mentor_level_surfaces_completed": {
+          "type": "boolean",
+          "description": "Must be true for passed/waiting_human candidate pools. This confirms each viable or rejected programme surface was drilled down to individual mentor profiles or directly anchored staff entries before Review."
+        },
+        "source_workbook_first": {
+          "type": "boolean",
+          "const": true,
+          "description": "Candidate recall must start from the internal total table before official web expansion."
+        },
+        "source_workbook_policy": {
+          "const": "required_first_recall_reference",
+          "description": "The internal total table is required as the first recall reference but cannot be final selected evidence."
+        },
+        "target_schools": {
+          "type": "array",
+          "description": "Confirmed target schools that require school-level full recall before quota selection.",
+          "items": {
+            "oneOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "object",
+                "additionalProperties": true,
+                "properties": {
+                  "school": {
+                    "type": "string"
+                  },
+                  "school_name": {
+                    "type": "string"
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "official_name": {
+                    "type": "string"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "school_recall_policy": {
+          "const": "full_recall_before_quota_selection",
+          "description": "When target_schools are listed, each school must complete full recall before final quota selection."
+        },
+        "quota_stop_policy": {
+          "const": "never_stop_at_quota_complete_required_surfaces",
+          "description": "Finding enough preliminary mentors is never a stop condition; required surfaces must be completed first."
+        }
+      }
+    },
+    "recallCoverage": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "checked_surfaces"
+      ],
+      "properties": {
+        "root_cause": {
+          "type": "string"
+        },
+        "checked_surfaces": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "correction": {
+          "type": "string"
+        },
+        "search_audit_rows": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/searchAuditRow"
+          }
+        },
+        "school_recall_rows": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/schoolRecallRow"
+          }
+        }
+      }
+    },
+    "schoolRecallRow": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "school",
+        "required_surfaces_completed",
+        "mentor_level_surfaces_completed",
+        "checked_surfaces",
+        "candidate_ids_created"
+      ],
+      "properties": {
+        "school": {
+          "type": "string",
+          "minLength": 1
+        },
+        "required_surfaces_completed": {
+          "type": "boolean"
+        },
+        "mentor_level_surfaces_completed": {
+          "type": "boolean"
+        },
+        "checked_surfaces": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "candidate_ids_created": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "surface_statuses": {
+          "type": "array",
+          "description": "Per-school surface matrix. Each required surface type must appear here with audit row ids.",
+          "items": {
+            "$ref": "#/$defs/surfaceStatus"
+          }
+        },
+        "open_issues": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "surfaceStatus": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "surface_type",
+        "status",
+        "search_audit_row_ids",
+        "candidate_ids_created"
+      ],
+      "properties": {
+        "surface_type": {
+          "enum": [
+            "source_workbook",
+            "programme_page",
+            "department_page",
+            "faculty_directory",
+            "people_search",
+            "keyword_search",
+            "keyword_search_en",
+            "keyword_search_zh",
+            "supervisor_list",
+            "publication_search",
+            "user_seeded",
+            "other"
+          ]
+        },
+        "status": {
+          "enum": [
+            "completed",
+            "no_match",
+            "needs_research",
+            "blocked"
+          ]
+        },
+        "search_audit_row_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "candidate_ids_created": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "no_match_reason": {
+          "type": "string"
+        }
+      }
+    },
+    "searchAuditRow": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "surface_id",
+        "surface_type",
+        "url_or_query",
+        "terms_used",
+        "status",
+        "candidate_names_found",
+        "candidate_ids_created",
+        "hard_rejected_names",
+        "checked_at",
+        "evidence_fields"
+      ],
+      "properties": {
+        "surface_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "surface_type": {
+          "enum": [
+            "source_workbook",
+            "official_surface",
+            "programme_page",
+            "department_page",
+            "faculty_directory",
+            "people_search",
+            "keyword_search",
+            "keyword_search_en",
+            "keyword_search_zh",
+            "supervisor_list",
+            "publication_search",
+            "user_seeded",
+            "other"
+          ]
+        },
+        "source_workbook_path": {
+          "type": "string"
+        },
+        "url_or_query": {
+          "type": "string",
+          "minLength": 1
+        },
+        "terms_used": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "status": {
+          "enum": [
+            "completed",
+            "no_match",
+            "needs_research",
+            "blocked"
+          ]
+        },
+        "candidate_names_found": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "candidate_ids_created": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "hard_rejected_names": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "no_match_reason": {
+          "type": "string"
+        },
+        "checked_at": {
+          "type": "string"
+        },
+        "evidence_fields": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "riskItem": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "message",
+        "severity"
+      ],
+      "properties": {
+        "message": {
+          "type": "string",
+          "minLength": 1
+        },
+        "severity": {
+          "enum": [
+            "low",
+            "medium",
+            "high",
+            "blocking"
+          ]
+        }
+      }
+    },
+    "reviewItem": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "gate",
+        "status",
+        "message"
+      ],
+      "properties": {
+        "gate": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "passed",
+            "failed",
+            "needs_human"
+          ]
+        },
+        "message": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "reviewQuotaShortfall": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "scope",
+        "expected",
+        "min_selected",
+        "actual_selected"
+      ],
+      "properties": {
+        "scope": {
+          "enum": [
+            "school",
+            "region",
+            "total"
+          ]
+        },
+        "expected": {
+          "type": "string"
+        },
+        "min_selected": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "actual_selected": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    }
+  }
+}

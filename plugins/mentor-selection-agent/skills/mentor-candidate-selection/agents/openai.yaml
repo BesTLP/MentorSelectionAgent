@@ -1,0 +1,4 @@
+interface:
+  display_name: "Candidate Selection"
+  short_description: "Selects verified mentor candidates from tables and official sources"
+  default_prompt: "Use $mentor-candidate-selection after requirements are confirmed."

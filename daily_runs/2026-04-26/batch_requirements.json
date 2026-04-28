@@ -1,0 +1,750 @@
+﻿{
+    "batch_id":  "2026-04-26",
+    "date":  "2026-04-26",
+    "generated_at":  "2026-04-26T13:31:01+00:00",
+    "declared_student_count":  null,
+    "parsed_student_count":  9,
+    "warnings":  [
+
+                 ],
+    "students":  [
+                     {
+                         "student_name":  "冯熙",
+                         "case_id":  "冯熙-2026-04-26-580c5fdd",
+                         "entry_year":  "2027 Fall",
+                         "degree_level":  "PhD",
+                         "countries_or_regions":  [
+                                                      "澳门",
+                                                      "新西兰"
+                                                  ],
+                         "target_schools_text":  "澳门大学2，澳科大1，奥塔哥1，奥克兰1",
+                         "ranking_preference":  "参考上述要求",
+                         "research_directions":  "合作教育、跨境教育",
+                         "not_accepted":  "",
+                         "interdisciplinary":  "可以接受交叉 但是不太能太偏ai 偏性别学 管理学交叉都可以接受\n8. 是否接受导师5年内有相关方向期刊发表（如导师3年内无相关发表）：否",
+                         "target_count":  5,
+                         "selection_round":  {
+                                                 "current_round":  1,
+                                                 "round_label":  "第 1 轮",
+                                                 "raw":  "1轮 结算 择导个数：5个DDL：4.22"
+                                             },
+                         "exclusion_policy":  {
+                                                  "avoid_previous_mentors":  false,
+                                                  "avoid_previous_schools":  false,
+                                                  "avoid_all_previous_mentor_rounds":  false,
+                                                  "mentor_rounds_to_avoid":  [
+
+                                                                             ],
+                                                  "mentor_round_labels_to_avoid":  [
+
+                                                                                   ],
+                                                  "excluded_mentor_names":  [
+
+                                                                            ],
+                                                  "excluded_result_sources":  [
+
+                                                                              ],
+                                                  "missing_round_result_dirs":  [
+
+                                                                                ]
+                                              },
+                         "hard_quotas":  {
+                                             "schools":  [
+                                                             {
+                                                                 "name":  "澳门大学",
+                                                                 "count":  2,
+                                                                 "hard":  true
+                                                             },
+                                                             {
+                                                                 "name":  "澳门科技大学",
+                                                                 "count":  1,
+                                                                 "hard":  true
+                                                             },
+                                                             {
+                                                                 "name":  "奥塔哥大学",
+                                                                 "count":  1,
+                                                                 "hard":  true
+                                                             },
+                                                             {
+                                                                 "name":  "奥克兰大学",
+                                                                 "count":  1,
+                                                                 "hard":  true
+                                                             }
+                                                         ],
+                                             "regions":  [
+
+                                                         ],
+                                             "directions":  [
+
+                                                            ],
+                                             "per_school":  false
+                                         },
+                         "hard_constraints":  [
+                                                  "scholarship_required"
+                                              ],
+                         "soft_constraints":  [
+                                                  "avoid_too_ai"
+                                              ],
+                         "special_notes":  [
+
+                                           ],
+                         "user_seeded_mentors":  [
+                                                     {
+                                                         "url":  "https://fed.um.edu.mo/zh-hant/xin-guo/"
+                                                     },
+                                                     {
+                                                         "url":  "https://wm-fs2.must.edu.mo/group1/M00/0A/4D/rBCDpGmKjHqAAHGsAAQDNIxvDb8130.pdf"
+                                                     },
+                                                     {
+                                                         "url":  "https://www.otago.ac.nz/education/staff/vivienne-anderson"
+                                                     }
+                                                 ],
+                         "business":  {
+                                          "coordinator":  "Winnie",
+                                          "selection_type":  "1轮 结算",
+                                          "deadline":  "2026-04-22"
+                                      },
+                         "risks":  [
+
+                                   ],
+                         "raw_text":  "冯熙\n【择导需求】\n1. 申请入学年份（entry year）：27秋\n2. 意向国家：澳门、新西兰\n3. 具体意向院校：澳门大学2，澳科大1，奥塔哥1，奥克兰1\n4. 有无院校排名偏好：参考上述要求\n5. 专业范围：合作教育、跨境教育\n6. 不接受的学校 / 专业 / 研究方向 / 院系部门 / 地理位置：\n7. 能否接受交叉学科：可以接受交叉 但是不太能太偏ai 偏性别学 管理学交叉都可以接受\n8. 是否接受导师5年内有相关方向期刊发表（如导师3年内无相关发表）：否\n9. 是否理解根据实际情况，择导可能有所调整，保持沟通：是\n10. 参考导师主页链接及是否可以纳入本次择导：（有合适的可以列入择导）\nhttps://fed.um.edu.mo/zh-hant/xin-guo/\nhttps://fed.um.edu.mo/zh-hant/xin-guo/\nhttps://wm-fs2.must.edu.mo/group1/M00/0A/4D/rBCDpGmKjHqAAHGsAAQDNIxvDb8130.pdf\nhttps://wm-fs2.must.edu.mo/group1/M00/0A/4D/rBCDpGmKjHqAAHGsAAQDNIxvDb8130.pdf\nhttps://www.otago.ac.nz/education/staff/vivienne-anderson\n11. 其他特殊需求：需要有奖学金\n【业务详情】“内部业务信息（请勿发给学生）”\n沟通与协调专员：Winnie择导类型：1轮 结算 择导个数：5个DDL：4.22\n❌是否避开之前导师：/\n❌是否避开之前院校：/"
+                     },
+                     {
+                         "student_name":  "陈隆",
+                         "case_id":  "陈隆-2026-04-26-3b4a5809",
+                         "entry_year":  "2027 Fall",
+                         "degree_level":  "PhD",
+                         "countries_or_regions":  [
+                                                      "香港"
+                                                  ],
+                         "target_schools_text":  "港大、港中文",
+                         "ranking_preference":  "世界前50",
+                         "research_directions":  "优先民族音乐学 、中国音乐研究-7、其次音乐教育【优先于器乐】-3（如果民族音乐学 、中国音乐研究导师名额不够自动划入音乐教育方向）",
+                         "not_accepted":  "无",
+                         "interdisciplinary":  "接受\n8. 是否接受导师5年内有相关方向期刊发表（如导师3年内无相关发表）：是",
+                         "target_count":  10,
+                         "selection_round":  {
+                                                 "current_round":  1,
+                                                 "round_label":  "第 1 轮",
+                                                 "raw":  "第一批择导(结算)"
+                                             },
+                         "exclusion_policy":  {
+                                                  "avoid_previous_mentors":  false,
+                                                  "avoid_previous_schools":  false,
+                                                  "avoid_all_previous_mentor_rounds":  false,
+                                                  "mentor_rounds_to_avoid":  [
+
+                                                                             ],
+                                                  "mentor_round_labels_to_avoid":  [
+
+                                                                                   ],
+                                                  "excluded_mentor_names":  [
+
+                                                                            ],
+                                                  "excluded_result_sources":  [
+
+                                                                              ],
+                                                  "missing_round_result_dirs":  [
+
+                                                                                ]
+                                              },
+                         "hard_quotas":  {
+                                             "schools":  [
+
+                                                         ],
+                                             "regions":  [
+
+                                                         ],
+                                             "directions":  [
+                                                                {
+                                                                    "name":  "民族音乐学/中国音乐研究",
+                                                                    "count":  7,
+                                                                    "hard":  true
+                                                                },
+                                                                {
+                                                                    "name":  "音乐教育",
+                                                                    "count":  3,
+                                                                    "hard":  true
+                                                                }
+                                                            ],
+                                             "per_school":  false
+                                         },
+                         "hard_constraints":  [
+
+                                              ],
+                         "soft_constraints":  [
+
+                                              ],
+                         "special_notes":  [
+                                               "housing_required",
+                                               "hk_identity"
+                                           ],
+                         "user_seeded_mentors":  [
+
+                                                 ],
+                         "business":  {
+                                          "coordinator":  "Amanda zhang",
+                                          "selection_type":  "第一批择导(结算)",
+                                          "deadline":  "2026-04-22"
+                                      },
+                         "risks":  [
+
+                                   ],
+                         "raw_text":  "陈隆\n1. 申请入学年份（entry year）：2027秋季\n2. 意向国家：中国香港\n3. 具体意向院校：港大、港中文\n4. 有无院校排名偏好：世界前50\n5. 专业范围：优先民族音乐学 、中国音乐研究-7、其次音乐教育【优先于器乐】-3（如果民族音乐学 、中国音乐研究导师名额不够自动划入音乐教育方向）\n6. 不接受的学校 / 专业 / 研究方向 / 院系部门 / 地理位置：无\n7. 能否接受交叉学科：接受\n8. 是否接受导师5年内有相关方向期刊发表（如导师3年内无相关发表）：是\n9. 是否理解根据实际情况，择导可能有所调整，保持沟通：是\n10. 参考导师主页链接及是否可以纳入本次择导：无\n11. 其他特殊需求：需要申请宿舍；学生为香港身份\n【业务详情】“内部业务信息（请勿发给学生）”\n沟通与协调专员：Amanda zhang\n择导类型：第一批择导(结算)\n择导个数：10个\nDDL：4.22\n❌是否避开之前导师（请上传过往择导表并注明需避开导师）：否\n❌是否避开之前院校（请上传过往择导表并注明需避开院校）：否"
+                     },
+                     {
+                         "student_name":  "田潇雨",
+                         "case_id":  "田潇雨-2026-04-26-0b8d4b41",
+                         "entry_year":  "2027",
+                         "degree_level":  "PhD",
+                         "countries_or_regions":  [
+                                                      "澳大利亚",
+                                                      "美国"
+                                                  ],
+                         "target_schools_text":  "明确指定院校及数量：在以下几个学校选5个冲刺：UCB，\n匹配：NYU，密歇根大学安娜堡分校，西北大学，杜克大学\n非常匹配：弗吉尼亚大学，乔治城大学，范德堡大学，BU，UIUC",
+                         "ranking_preference":  "",
+                         "research_directions":  "关键词不超过 3 个，建议范围由大至小写，如有清晰的细分方向，请写上；可明确优先级或比例（如视觉传达 - 1、动画设计 - 5）该点仅写专业相关的内容！！:（1）IP与数据隐私合规；（2）AIGC权属（可版权性）及责任分配（如未经许可进行的数据训练问题等）；（3）AI及数据监管政策；（4）娱乐法相关；（5）IP运营相关（IP申请、许可、衍生品开发）",
+                         "not_accepted":  "完全偏向于专利或涉及理工科背景的研究方向",
+                         "interdisciplinary":  "接受且希望\n8. 是否接受导师5年内有相关方向期刊发表（如导师3年内无相关发表）：",
+                         "target_count":  5,
+                         "selection_round":  {
+                                                 "current_round":  1,
+                                                 "round_label":  "第 1 轮",
+                                                 "raw":  "(结算 / 不结算)第一轮结算"
+                                             },
+                         "exclusion_policy":  {
+                                                  "avoid_previous_mentors":  true,
+                                                  "avoid_previous_schools":  true,
+                                                  "avoid_all_previous_mentor_rounds":  true,
+                                                  "mentor_rounds_to_avoid":  [
+
+                                                                             ],
+                                                  "mentor_round_labels_to_avoid":  [
+
+                                                                                   ],
+                                                  "excluded_mentor_names":  [
+
+                                                                            ],
+                                                  "excluded_result_sources":  [
+
+                                                                              ],
+                                                  "missing_round_result_dirs":  [
+
+                                                                                ]
+                                              },
+                         "hard_quotas":  {
+                                             "schools":  [
+
+                                                         ],
+                                             "regions":  [
+                                                             {
+                                                                 "name":  "澳大利亚",
+                                                                 "count":  1,
+                                                                 "hard":  true
+                                                             }
+                                                         ],
+                                             "directions":  [
+
+                                                            ],
+                                             "per_school":  false
+                                         },
+                         "hard_constraints":  [
+
+                                              ],
+                         "soft_constraints":  [
+
+                                              ],
+                         "special_notes":  [
+
+                                           ],
+                         "user_seeded_mentors":  [
+
+                                                 ],
+                         "business":  {
+                                          "coordinator":  "sue",
+                                          "selection_type":  "(结算 / 不结算)第一轮结算",
+                                          "deadline":  "2026-04-22"
+                                      },
+                         "risks":  [
+
+                                   ],
+                         "raw_text":  "田潇雨\n1. 申请入学年份（entry year）：2027\n2. 意向国家：建议明确重点或分配比例（如英国 - 5、澳洲 - 1）:10位美国\n3. 具体意向院校：明确指定院校及数量：在以下几个学校选5个冲刺：UCB，\n匹配：NYU，密歇根大学安娜堡分校，西北大学，杜克大学\n非常匹配：弗吉尼亚大学，乔治城大学，范德堡大学，BU，UIUC\n4. 有无院校排名偏好：\n5. 专业范围：关键词不超过 3 个，建议范围由大至小写，如有清晰的细分方向，请写上；可明确优先级或比例（如视觉传达 - 1、动画设计 - 5）该点仅写专业相关的内容！！:（1）IP与数据隐私合规；（2）AIGC权属（可版权性）及责任分配（如未经许可进行的数据训练问题等）；（3）AI及数据监管政策；（4）娱乐法相关；（5）IP运营相关（IP申请、许可、衍生品开发）\n6. 不接受的学校 / 专业 / 研究方向 / 院系部门 / 地理位置：完全偏向于专利或涉及理工科背景的研究方向\n7. 能否接受交叉学科：接受且希望\n8. 是否接受导师5年内有相关方向期刊发表（如导师3年内无相关发表）：\n9. 是否理解根据实际情况，择导可能有所调整，保持沟通：是\n10. 参考导师主页链接及是否可以纳入本次择导：（如有，请明确）\n11. 其他特殊需求：（所有其他上述未涉及的需求都备注在这里！）\n业务详情】“内部业务信息（请勿发给学生）”\n沟通与协调专员：sue\n择导类型：(结算 / 不结算)第一轮结算\n择导个数：5个\nDDL：4.22（提前择导助理交付日期，可能与学生约定不一致）\n❌是否避开之前导师（请上传过往择导表并注明需避开导师）：是\n❌是否避开之前院校（请上传过往择导表并注明需避开院校）：是",
+                         "stage_output":  "cases\\tian-xiaoyu-2027fall-us-ip-data-privacy-ai-law\\stages\\workbook.confirmed.json"
+                     },
+                     {
+                         "student_name":  "刘郑星儿",
+                         "case_id":  "刘郑星儿-2026-04-26-2863376f",
+                         "entry_year":  "2026 Fall primary; 2027 Spring secondary",
+                         "degree_level":  "PhD",
+                         "countries_or_regions":  [
+                                                      "香港",
+                                                      "澳门"
+                                                  ],
+                         "target_schools_text":  "港校中外合办（1-2位）如果没有就主要看港八",
+                         "ranking_preference":  "无",
+                         "research_directions":  "教育学及相关",
+                         "not_accepted":  "",
+                         "interdisciplinary":  "否\n8. 是否接受导师5年内有相关方向期刊发表（如导师3年内无相关发表）：否",
+                         "target_count":  6,
+                         "selection_round":  {
+                                                 "current_round":  4,
+                                                 "round_label":  "第 4 轮",
+                                                 "raw":  "第四轮 (结算 / 不结算)结算"
+                                             },
+                         "exclusion_policy":  {
+                                                  "avoid_previous_mentors":  false,
+                                                  "avoid_previous_schools":  false,
+                                                  "avoid_all_previous_mentor_rounds":  false,
+                                                  "mentor_rounds_to_avoid":  [
+
+                                                                             ],
+                                                  "mentor_round_labels_to_avoid":  [
+
+                                                                                   ],
+                                                  "excluded_mentor_names":  [
+
+                                                                            ],
+                                                  "excluded_result_sources":  [
+
+                                                                              ],
+                                                  "missing_round_result_dirs":  [
+
+                                                                                ]
+                                              },
+                         "hard_quotas":  {
+                                             "schools":  [
+
+                                                         ],
+                                             "regions":  [
+
+                                                         ],
+                                             "directions":  [
+
+                                                            ],
+                                             "per_school":  false
+                                         },
+                         "hard_constraints":  [
+                                                  "scholarship_required",
+                                                  "no_interdisciplinary"
+                                              ],
+                         "soft_constraints":  [
+
+                                              ],
+                         "special_notes":  [
+
+                                           ],
+                         "user_seeded_mentors":  [
+
+                                                 ],
+                         "business":  {
+                                          "coordinator":  "Tracy",
+                                          "selection_type":  "第四轮 (结算 / 不结算)结算",
+                                          "deadline":  "2026-04-22"
+                                      },
+                         "risks":  [
+
+                                   ],
+                         "raw_text":  "刘郑星儿\n1. 申请入学年份（entry year）：26秋为主，27春为辅，但都需要详细注明相关信息\n2. 意向国家：香港 澳门\n3. 具体意向院校：港校中外合办（1-2位）如果没有就主要看港八\n4. 有无院校排名偏好：无\n5. 专业范围：教育学及相关\n6. 不接受的学校 / 专业 / 研究方向 / 院系部门 / 地理位置：\n7. 能否接受交叉学科：否\n8. 是否接受导师5年内有相关方向期刊发表（如导师3年内无相关发表）：否\n9. 是否理解根据实际情况，择导可能有所调整，保持沟通：是\n10. 参考导师主页链接及是否可以纳入本次择导：（如有，请明确）\n11. 其他特殊需求：（所有其他上述未涉及的需求都备注在这里！）\n【重点】一定详细注明奖学金信息，且只考虑有奖学金甚至全奖的院校\n【业务详情】\n沟通与协调专员：Tracy\n择导类型：第四轮 (结算 / 不结算)结算\n择导个数：6个\nDDL：0422",
+                         "stage_output":  "cases\\liu-zheng-xinger-2026fall-2027spring-hk-macao-education-funded\\stages\\workbook.confirmed.json"
+                     },
+                     {
+                         "student_name":  "戴婕安",
+                         "case_id":  "戴婕安-2026-04-26-421a8c33",
+                         "entry_year":  "2027",
+                         "degree_level":  "PhD",
+                         "countries_or_regions":  [
+                                                      "香港",
+                                                      "澳门",
+                                                      "台湾"
+                                                  ],
+                         "target_schools_text":  "港大 港中文 澳门大学 台湾都可以",
+                         "ranking_preference":  "参考3",
+                         "research_directions":  "autism+decision making+Gaba",
+                         "not_accepted":  "不要社会和组织心理",
+                         "interdisciplinary":  "否\n是否有理想的导师：无",
+                         "target_count":  10,
+                         "selection_round":  {
+                                                 "current_round":  2,
+                                                 "round_label":  "第 2 轮",
+                                                 "raw":  "第2轮择导(结算)"
+                                             },
+                         "exclusion_policy":  {
+                                                  "avoid_previous_mentors":  true,
+                                                  "avoid_previous_schools":  false,
+                                                  "avoid_all_previous_mentor_rounds":  true,
+                                                  "mentor_rounds_to_avoid":  [
+                                                                                 1
+                                                                             ],
+                                                  "mentor_round_labels_to_avoid":  [
+                                                                                       "第 1 轮"
+                                                                                   ],
+                                                  "excluded_mentor_names":  [
+
+                                                                            ],
+                                                  "excluded_result_sources":  [
+
+                                                                              ],
+                                                  "missing_round_result_dirs":  [
+
+                                                                                ]
+                                              },
+                         "hard_quotas":  {
+                                             "schools":  [
+
+                                                         ],
+                                             "regions":  [
+                                                             {
+                                                                 "name":  "香港",
+                                                                 "count":  4,
+                                                                 "hard":  true
+                                                             },
+                                                             {
+                                                                 "name":  "澳门",
+                                                                 "count":  2,
+                                                                 "hard":  true
+                                                             },
+                                                             {
+                                                                 "name":  "台湾",
+                                                                 "count":  4,
+                                                                 "hard":  true
+                                                             }
+                                                         ],
+                                             "directions":  [
+
+                                                            ],
+                                             "per_school":  false
+                                         },
+                         "hard_constraints":  [
+                                                  "scholarship_required",
+                                                  "avoid_social_or_organizational_psychology",
+                                                  "no_interdisciplinary"
+                                              ],
+                         "soft_constraints":  [
+
+                                              ],
+                         "special_notes":  [
+
+                                           ],
+                         "user_seeded_mentors":  [
+
+                                                 ],
+                         "business":  {
+                                          "coordinator":  "Arianna",
+                                          "selection_type":  "第2轮择导(结算)",
+                                          "deadline":  "2026-04-22"
+                                      },
+                         "risks":  [
+                                       {
+                                           "code":  "previous_mentor_blacklist_missing",
+                                           "message":  "要求避开之前导师，但未提供具体名单。"
+                                       }
+                                   ],
+                         "raw_text":  "戴婕安\n1、申请年份（entry year）：2027\n2、意向国家/地区：香港-4个名额 澳门-2个 台湾-4个\n3、具体意向院校：港大 港中文 澳门大学 台湾都可以\n4、有无院校排名偏好：参考3\n5、专业范围：autism+decision making+Gaba\n6、❌不接受的学校/专业/地理位置：不要社会和组织心理\n7、是否有其他特殊需求（导师/奖学金）：必须有奖学金\n8、能否接受交叉学科：否\n是否有理想的导师：无\n9、是否理解根据实际情况，择导可能有所调整，保持沟通：是\n=============================================\n💁【业务详情】\n客户经理：Arianna，择导类型：第2轮择导(结算)，择导个数：10，DDL：4.22\n❌是否避开之前导师：是\n❌是否避开之前院校：否"
+                     },
+                     {
+                         "student_name":  "杨婷",
+                         "case_id":  "杨婷-2026-04-26-ac4a72d7",
+                         "entry_year":  "2027 Fall",
+                         "degree_level":  "PhD",
+                         "countries_or_regions":  [
+                                                      "澳大利亚"
+                                                  ],
+                         "target_schools_text":  "墨尔本大学、澳国立大学、悉尼大学",
+                         "ranking_preference":  "QS 50",
+                         "research_directions":  "1）东欧（俄 / 白 / 乌 / 中亚）地缘政治与国际物流供应链安全\n2）欧亚经济联盟（EEU）/ 独联体（CIS）区域一体化与国际商务规则\n欧亚一体化的地缘政治逻辑、贸易便利化、海关规则、物流壁垒\n中国 - 中亚 - 东欧经贸合作（一带一路）中的物流与政治风险",
+                         "not_accepted":  "暂无",
+                         "interdisciplinary":  "可以",
+                         "target_count":  3,
+                         "selection_round":  {
+                                                 "current_round":  1,
+                                                 "round_label":  "第 1 轮",
+                                                 "raw":  "第1轮择导替换"
+                                             },
+                         "exclusion_policy":  {
+                                                  "avoid_previous_mentors":  true,
+                                                  "avoid_previous_schools":  false,
+                                                  "avoid_all_previous_mentor_rounds":  true,
+                                                  "mentor_rounds_to_avoid":  [
+
+                                                                             ],
+                                                  "mentor_round_labels_to_avoid":  [
+
+                                                                                   ],
+                                                  "excluded_mentor_names":  [
+
+                                                                            ],
+                                                  "excluded_result_sources":  [
+
+                                                                              ],
+                                                  "missing_round_result_dirs":  [
+
+                                                                                ]
+                                              },
+                         "hard_quotas":  {
+                                             "schools":  [
+
+                                                         ],
+                                             "regions":  [
+
+                                                         ],
+                                             "directions":  [
+
+                                                            ],
+                                             "per_school":  false
+                                         },
+                         "hard_constraints":  [
+                                                  "no_asian_mentor",
+                                                  "professor_required"
+                                              ],
+                         "soft_constraints":  [
+
+                                              ],
+                         "special_notes":  [
+
+                                           ],
+                         "user_seeded_mentors":  [
+
+                                                 ],
+                         "business":  {
+                                          "coordinator":  "Nelly",
+                                          "selection_type":  "第1轮择导替换",
+                                          "deadline":  "2025-04-23"
+                                      },
+                         "risks":  [
+                                       {
+                                           "code":  "previous_mentor_blacklist_missing",
+                                           "message":  "要求避开之前导师，但未提供具体名单。"
+                                       }
+                                   ],
+                         "raw_text":  "杨婷\n1、申请年份（entry year）：27fall\n2、意向国家：澳大利亚\n3、具体意向院校：墨尔本大学、澳国立大学、悉尼大学\n4、有无院校排名偏好：QS 50\n5、专业范围：\n1）东欧（俄 / 白 / 乌 / 中亚）地缘政治与国际物流供应链安全\n2）欧亚经济联盟（EEU）/ 独联体（CIS）区域一体化与国际商务规则\n欧亚一体化的地缘政治逻辑、贸易便利化、海关规则、物流壁垒\n中国 - 中亚 - 东欧经贸合作（一带一路）中的物流与政治风险\n6、❌不接受的学校/专业/地理位置：暂无\n    ❌不接受的专业:无\n    ❌不接受的研究方向:无\n    ❌不接受的院系部门:无\n    ❌不接受的地理位置:无\n7、是否有其他特殊需求：不要亚洲导师/要正教授\n8、能否接受交叉学科：可以\n9、是否理解根据实际情况，择导可能有所调整，保持沟通：是\n❌是否避开之前导师：是\n❌是否避开之前院校：否\n3.【业务详情】\n客户经理：Nelly\n择导类型：第1轮择导替换\n择导数量：3\nDDL: 2025年4月23日",
+                         "stage_output":  "cases\\yang-ting-2027fall-australia-eurasia-geopolitics-logistics-supply-chain\\stages\\workbook.confirmed.json"
+                     },
+                     {
+                         "student_name":  "杨嘉宁",
+                         "case_id":  "杨嘉宁-2026-04-26-1d33401d",
+                         "entry_year":  "2027 Fall",
+                         "degree_level":  "PhD",
+                         "countries_or_regions":  [
+                                                      "香港",
+                                                      "澳门"
+                                                  ],
+                         "target_schools_text":  "香港教育大学、香港中文大学、香港浸会大学、澳门大学、澳门理工大学、澳门科技大学\n（港教育分配3位老师名额，2位老师放在香港别的学校。5位老师放在澳门地区。总共10位老师择导名额）",
+                         "ranking_preference":  "港澳院校",
+                         "research_directions":  "创意艺术教育、音乐教育、艺术教育（尽量选择爵士吉他表演和教育相关的）",
+                         "not_accepted":  "/",
+                         "interdisciplinary":  "不明确\n是否有理想的导师：无",
+                         "target_count":  10,
+                         "selection_round":  {
+                                                 "current_round":  1,
+                                                 "round_label":  "第 1 轮",
+                                                 "raw":  "一轮择导"
+                                             },
+                         "exclusion_policy":  {
+                                                  "avoid_previous_mentors":  false,
+                                                  "avoid_previous_schools":  false,
+                                                  "avoid_all_previous_mentor_rounds":  false,
+                                                  "mentor_rounds_to_avoid":  [
+
+                                                                             ],
+                                                  "mentor_round_labels_to_avoid":  [
+
+                                                                                   ],
+                                                  "excluded_mentor_names":  [
+
+                                                                            ],
+                                                  "excluded_result_sources":  [
+
+                                                                              ],
+                                                  "missing_round_result_dirs":  [
+
+                                                                                ]
+                                              },
+                         "hard_quotas":  {
+                                             "schools":  [
+
+                                                         ],
+                                             "regions":  [
+
+                                                         ],
+                                             "directions":  [
+
+                                                            ],
+                                             "per_school":  false
+                                         },
+                         "hard_constraints":  [
+
+                                              ],
+                         "soft_constraints":  [
+
+                                              ],
+                         "special_notes":  [
+
+                                           ],
+                         "user_seeded_mentors":  [
+
+                                                 ],
+                         "business":  {
+                                          "coordinator":  "crystal chu",
+                                          "selection_type":  "一轮择导",
+                                          "deadline":  "2026-04-23"
+                                      },
+                         "risks":  [
+
+                                   ],
+                         "raw_text":  "杨嘉宁\n1、申请年份（entry year）：2027秋季\n2、意向国家/地区：香港、澳门\n3、具体意向院校：香港教育大学、香港中文大学、香港浸会大学、澳门大学、澳门理工大学、澳门科技大学\n（港教育分配3位老师名额，2位老师放在香港别的学校。5位老师放在澳门地区。总共10位老师择导名额）\n4、有无院校排名偏好：港澳院校\n5、专业范围：创意艺术教育、音乐教育、艺术教育（尽量选择爵士吉他表演和教育相关的）\n6、❌不接受的学校/专业/地理位置：/\n7、是否有其他特殊需求（导师/奖学金）：暂无\n8、能否接受交叉学科：不明确\n是否有理想的导师：无\n9、是否理解根据实际情况，择导可能有所调整，保持沟通：是。                 【业务详情】\n沟通与协调专员：crystal chu\n择导类型：一轮择导，结算\n择导个数：10个\nDDL：4.23"
+                     },
+                     {
+                         "student_name":  "刘弦歌",
+                         "case_id":  "刘弦歌-2026-04-26-cacba72c",
+                         "entry_year":  "2027",
+                         "degree_level":  "PhD",
+                         "countries_or_regions":  [
+                                                      "美国"
+                                                  ],
+                         "target_schools_text":  "1.USC（南加州大学）：选择2-3个导师\n2.洛杉矶比较近的学校，2小时通勤的学校。以专业匹配度来看，不限制qs排名。选2个学校。每个学校1-2个导师",
+                         "ranking_preference":  "",
+                         "research_directions":  "1.导演\n2.编剧\n3.制片\n4.电影产业与市场：偏实践\n研究电影产业的运作机制、市场策略、电影制作与分销、票房分析等。\n导师最好是有交叉方向，涉及上述的多个专业方向",
+                         "not_accepted":  "不要偏理论，毕业要求不能是交论文的方式。",
+                         "interdisciplinary":  "是",
+                         "target_count":  null,
+                         "selection_round":  {
+                                                 "current_round":  null,
+                                                 "round_label":  "未标明轮次",
+                                                 "raw":  ""
+                                             },
+                         "exclusion_policy":  {
+                                                  "avoid_previous_mentors":  false,
+                                                  "avoid_previous_schools":  false,
+                                                  "avoid_all_previous_mentor_rounds":  false,
+                                                  "mentor_rounds_to_avoid":  [
+
+                                                                             ],
+                                                  "mentor_round_labels_to_avoid":  [
+
+                                                                                   ],
+                                                  "excluded_mentor_names":  [
+
+                                                                            ],
+                                                  "excluded_result_sources":  [
+
+                                                                              ],
+                                                  "missing_round_result_dirs":  [
+
+                                                                                ]
+                                              },
+                         "hard_quotas":  {
+                                             "schools":  [
+
+                                                         ],
+                                             "regions":  [
+
+                                                         ],
+                                             "directions":  [
+
+                                                            ],
+                                             "per_school":  false
+                                         },
+                         "hard_constraints":  [
+                                                  "practice_phd_only",
+                                                  "no_theory",
+                                                  "no_thesis_graduation"
+                                              ],
+                         "soft_constraints":  [
+
+                                              ],
+                         "special_notes":  [
+
+                                           ],
+                         "user_seeded_mentors":  [
+                                                     {
+                                                         "url":  "https://cinema.usc.edu/imap/index.cfm"
+                                                     }
+                                                 ],
+                         "business":  {
+                                          "coordinator":  "",
+                                          "selection_type":  "",
+                                          "deadline":  ""
+                                      },
+                         "risks":  [
+
+                                   ],
+                         "raw_text":  "刘弦歌\n1、申请年份（entry year）：2027年\n2、意向国家：美国\n3、具体意向院校：\n1.USC（南加州大学）：选择2-3个导师\n2.洛杉矶比较近的学校，2小时通勤的学校。以专业匹配度来看，不限制qs排名。选2个学校。每个学校1-2个导师\n4、专业范围：\n1.导演\n2.编剧\n3.制片\n4.电影产业与市场：偏实践\n研究电影产业的运作机制、市场策略、电影制作与分销、票房分析等。\n导师最好是有交叉方向，涉及上述的多个专业方向\n6、❌不接受的学校/专业/地理位置：不要偏理论，毕业要求不能是交论文的方式。\n7、是否有其他特殊需求：只要实践型phd，不能是理论型。学生自己搜索了一个program，可以让择导老师参考一下。https://cinema.usc.edu/imap/index.cfm\nprogram中phd专业的重点：探索电影、设计、新兴媒体与批判性思维的交叉领域\n8、能否接受交叉学科：是\n9、是否理解根据实际情况，择导可能有所调整，保持沟通：理解\n❌是否避开之前导师：否\n❌是否避开之前院校：否"
+                     },
+                     {
+                         "student_name":  "周炫",
+                         "case_id":  "周炫-2026-04-26-12f82c59",
+                         "entry_year":  "2027 Fall",
+                         "degree_level":  "PhD",
+                         "countries_or_regions":  [
+                                                      "香港",
+                                                      "新加坡",
+                                                      "澳大利亚",
+                                                      "欧陆"
+                                                  ],
+                         "target_schools_text":  "香港：港三+港城/新加坡：新二/澳大利亚：墨尔本大学、悉尼大学、新南威尔士大学/荷兰：阿姆斯特丹大学/德国：慕尼黑大学、柏林自由大学",
+                         "ranking_preference":  "QS50（上述列出来学校可以接受）",
+                         "research_directions":  "计算传播+平台社群生态和计算传播+政治传播",
+                         "not_accepted":  "无",
+                         "interdisciplinary":  "可以",
+                         "target_count":  13,
+                         "selection_round":  {
+                                                 "current_round":  1,
+                                                 "round_label":  "第 1 轮",
+                                                 "raw":  "第1轮择导"
+                                             },
+                         "exclusion_policy":  {
+                                                  "avoid_previous_mentors":  false,
+                                                  "avoid_previous_schools":  false,
+                                                  "avoid_all_previous_mentor_rounds":  false,
+                                                  "mentor_rounds_to_avoid":  [
+
+                                                                             ],
+                                                  "mentor_round_labels_to_avoid":  [
+
+                                                                                   ],
+                                                  "excluded_mentor_names":  [
+
+                                                                            ],
+                                                  "excluded_result_sources":  [
+
+                                                                              ],
+                                                  "missing_round_result_dirs":  [
+
+                                                                                ]
+                                              },
+                         "hard_quotas":  {
+                                             "schools":  [
+
+                                                         ],
+                                             "regions":  [
+
+                                                         ],
+                                             "directions":  [
+
+                                                            ],
+                                             "per_school":  true
+                                         },
+                         "hard_constraints":  [
+
+                                              ],
+                         "soft_constraints":  [
+
+                                              ],
+                         "special_notes":  [
+
+                                           ],
+                         "user_seeded_mentors":  [
+
+                                                 ],
+                         "business":  {
+                                          "coordinator":  "Nelly",
+                                          "selection_type":  "第1轮择导",
+                                          "deadline":  "2025-04-23"
+                                      },
+                         "risks":  [
+
+                                   ],
+                         "raw_text":  "周炫\n1、申请年份（entry year）：27年秋季\n2、意向国家：香港、新加坡、澳大利亚、欧陆\n3、具体意向院校：香港：港三+港城/新加坡：新二/澳大利亚：墨尔本大学、悉尼大学、新南威尔士大学/荷兰：阿姆斯特丹大学/德国：慕尼黑大学、柏林自由大学\n4、意向学校排名：QS50（上述列出来学校可以接受）\n5、专业范围：计算传播+平台社群生态和计算传播+政治传播\n6、❌不接受的学校/专业/地理位置：无\n    ❌不接受的专业:无\n    ❌不接受的研究方向:无\n    ❌不接受的院系部门:无\n    ❌不接受的地理位置:无\n7、是否有其他特殊需求：意向学校每个学校筛导1位\n8、能否接受交叉学科：可以\n9、是否理解根据实际情况，择导可能有所调整，保持沟通：是\n❌是否避开之前导师：否\n❌是否避开之前院校：否\n3.【业务详情】\n客户经理：Nelly\n择导类型：第1轮择导\n择导数量：13\nDDL: 2025年4月23日"
+                     }
+                 ]
+}

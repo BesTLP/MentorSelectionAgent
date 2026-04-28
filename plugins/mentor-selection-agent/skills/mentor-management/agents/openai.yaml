@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mentor Management"
+  short_description: "Builds mentor management workbooks grouped by region, school, and major"
+  default_prompt: "Use $mentor-management to rebuild mentor-management from the internal total tables."

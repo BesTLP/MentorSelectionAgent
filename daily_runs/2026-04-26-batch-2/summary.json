@@ -1,0 +1,64 @@
+﻿{
+  "batch_id": "2026-04-26",
+  "date": "2026-04-26",
+  "generated_at": "2026-04-26T13:49:27+00:00",
+  "batch_json": "daily_runs\\2026-04-26-batch-2\\batch_requirements.json",
+  "cases_root": "cases",
+  "concurrency": 1,
+  "execution_strategy": {
+    "heavy_case_concurrency": 1,
+    "lightweight_pipeline": "requirements_are_preparsed_before_heavy_selection",
+    "policy": "only lightweight requirement analysis and case bookkeeping may overlap; mentor recall, official verification, human review finalization stay serial by default"
+  },
+  "auto_final_timeout": 120,
+  "preflight": {
+    "skipped": true
+  },
+  "declared_student_count": null,
+  "parsed_student_count": 3,
+  "warnings": [],
+  "cases": [
+    {
+      "student_name": "周宇",
+      "case_id": "周宇-2026-04-26-fd6a40d8",
+      "case_dir": "cases\\周宇\\第 1 轮\\择导结果",
+      "target_count": 10,
+      "round_label": "第 1 轮",
+      "status": "needs_attention",
+      "human_review_html": "cases\\周宇\\第 1 轮\\择导结果\\human-review.html",
+      "attention": {
+        "code": "stage_output_missing",
+        "message": "该学生需求已入批量队列，但尚未有 workbook_rows/candidate_review_rows stage 可直接生成最终 Excel。"
+      }
+    },
+    {
+      "student_name": "熊一锐",
+      "case_id": "熊一锐-2026-04-26-0d0ea4d4",
+      "case_dir": "cases\\熊一锐\\第 2 轮\\择导结果",
+      "target_count": 5,
+      "round_label": "第 2 轮",
+      "status": "needs_attention",
+      "human_review_html": "cases\\熊一锐\\第 2 轮\\择导结果\\human-review.html",
+      "attention": {
+        "code": "stage_output_missing",
+        "message": "该学生需求已入批量队列，但尚未有 workbook_rows/candidate_review_rows stage 可直接生成最终 Excel。"
+      }
+    },
+    {
+      "student_name": "王禹昕",
+      "case_id": "王禹昕-2026-04-26-d2fc2873",
+      "case_dir": "cases\\王禹昕\\第 2 轮\\择导结果",
+      "target_count": 10,
+      "round_label": "第 2 轮",
+      "status": "needs_attention",
+      "human_review_html": "cases\\王禹昕\\第 2 轮\\择导结果\\human-review.html",
+      "attention": {
+        "code": "stage_output_missing",
+        "message": "该学生需求已入批量队列，但尚未有 workbook_rows/candidate_review_rows stage 可直接生成最终 Excel。"
+      }
+    }
+  ],
+  "completed_count": 0,
+  "needs_attention_count": 3,
+  "index_html": "daily_runs\\2026-04-26-batch-2\\index.html"
+}

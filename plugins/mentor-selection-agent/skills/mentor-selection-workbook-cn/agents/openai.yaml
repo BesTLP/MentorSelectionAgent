@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mentor Workbook CN"
+  short_description: "Chinese mentor screening workbook with sourced article/work evidence"
+  default_prompt: "Use $mentor-selection-workbook-cn to produce a Chinese counselor-facing mentor selection workbook in the latest grouped template, then compare it against the latest template asset before final delivery."

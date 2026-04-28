@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workbook Generation"
+  short_description: "Uses mentor-selection-workbook-cn to generate the final workbook"
+  default_prompt: "Use $mentor-workbook-generation with confirmed JSON to create the final workbook."

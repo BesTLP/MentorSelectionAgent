@@ -1,0 +1,151 @@
+﻿{
+  "batch_id": "2026-04-26",
+  "date": "2026-04-26",
+  "generated_at": "2026-04-26T13:41:15+00:00",
+  "batch_json": "daily_runs\\2026-04-26\\batch_requirements.json",
+  "cases_root": "cases",
+  "concurrency": 1,
+  "execution_strategy": {
+    "heavy_case_concurrency": 1,
+    "lightweight_pipeline": "requirements_are_preparsed_before_heavy_selection",
+    "policy": "only lightweight requirement analysis and case bookkeeping may overlap; mentor recall, official verification, human review finalization stay serial by default"
+  },
+  "auto_final_timeout": 120,
+  "preflight": {
+    "skipped": true
+  },
+  "declared_student_count": null,
+  "parsed_student_count": 9,
+  "warnings": [],
+  "cases": [
+    {
+      "student_name": "冯熙",
+      "case_id": "冯熙-2026-04-26-580c5fdd",
+      "case_dir": "cases\\冯熙\\第 1 轮\\择导结果",
+      "target_count": 5,
+      "round_label": "第 1 轮",
+      "status": "needs_attention",
+      "human_review_html": "cases\\冯熙\\第 1 轮\\择导结果\\human-review.html",
+      "attention": {
+        "code": "stage_output_missing",
+        "message": "该学生需求已入批量队列，但尚未有 workbook_rows/candidate_review_rows stage 可直接生成最终 Excel。"
+      }
+    },
+    {
+      "student_name": "陈隆",
+      "case_id": "陈隆-2026-04-26-3b4a5809",
+      "case_dir": "cases\\陈隆\\第 1 轮\\择导结果",
+      "target_count": 10,
+      "round_label": "第 1 轮",
+      "status": "needs_attention",
+      "human_review_html": "cases\\陈隆\\第 1 轮\\择导结果\\human-review.html",
+      "attention": {
+        "code": "stage_output_missing",
+        "message": "该学生需求已入批量队列，但尚未有 workbook_rows/candidate_review_rows stage 可直接生成最终 Excel。"
+      }
+    },
+    {
+      "student_name": "田潇雨",
+      "case_id": "田潇雨-2026-04-26-0b8d4b41",
+      "case_dir": "cases\\田潇雨\\第 1 轮\\择导结果",
+      "target_count": 5,
+      "round_label": "第 1 轮",
+      "status": "completed",
+      "stage_output": "cases\\田潇雨\\第 1 轮\\择导结果\\stages\\human_review.json",
+      "human_review_html": "cases\\田潇雨\\第 1 轮\\择导结果\\human-review.html",
+      "confirmed_json": "cases\\田潇雨\\第 1 轮\\择导结果\\stages\\workbook.confirmed.json",
+      "final_workbook": "cases\\田潇雨\\第 1 轮\\择导结果\\择导结果.xlsx",
+      "validation": [
+        "validate-finalization-ready",
+        "build-final-workbook-from-human-review --default-approved-after-timeout"
+      ]
+    },
+    {
+      "student_name": "刘郑星儿",
+      "case_id": "刘郑星儿-2026-04-26-2863376f",
+      "case_dir": "cases\\刘郑星儿\\第 4 轮\\择导结果",
+      "target_count": 6,
+      "round_label": "第 4 轮",
+      "status": "completed",
+      "stage_output": "cases\\刘郑星儿\\第 4 轮\\择导结果\\stages\\human_review.json",
+      "human_review_html": "cases\\刘郑星儿\\第 4 轮\\择导结果\\human-review.html",
+      "confirmed_json": "cases\\刘郑星儿\\第 4 轮\\择导结果\\stages\\workbook.confirmed.json",
+      "final_workbook": "cases\\刘郑星儿\\第 4 轮\\择导结果\\择导结果.xlsx",
+      "validation": [
+        "validate-finalization-ready",
+        "build-final-workbook-from-human-review --default-approved-after-timeout"
+      ]
+    },
+    {
+      "student_name": "戴婕安",
+      "case_id": "戴婕安-2026-04-26-421a8c33",
+      "case_dir": "cases\\戴婕安\\第 2 轮\\择导结果",
+      "target_count": 10,
+      "round_label": "第 2 轮",
+      "status": "needs_attention",
+      "human_review_html": "cases\\戴婕安\\第 2 轮\\择导结果\\human-review.html",
+      "attention": {
+        "code": "stage_output_missing",
+        "message": "该学生需求已入批量队列，但尚未有 workbook_rows/candidate_review_rows stage 可直接生成最终 Excel。"
+      }
+    },
+    {
+      "student_name": "杨婷",
+      "case_id": "杨婷-2026-04-26-ac4a72d7",
+      "case_dir": "cases\\杨婷\\第 1 轮\\择导结果",
+      "target_count": 3,
+      "round_label": "第 1 轮",
+      "status": "completed",
+      "stage_output": "cases\\杨婷\\第 1 轮\\择导结果\\stages\\human_review.json",
+      "human_review_html": "cases\\杨婷\\第 1 轮\\择导结果\\human-review.html",
+      "confirmed_json": "cases\\杨婷\\第 1 轮\\择导结果\\stages\\workbook.confirmed.json",
+      "final_workbook": "cases\\杨婷\\第 1 轮\\择导结果\\择导结果.xlsx",
+      "validation": [
+        "validate-finalization-ready",
+        "build-final-workbook-from-human-review --default-approved-after-timeout"
+      ]
+    },
+    {
+      "student_name": "杨嘉宁",
+      "case_id": "杨嘉宁-2026-04-26-1d33401d",
+      "case_dir": "cases\\杨嘉宁\\第 1 轮\\择导结果",
+      "target_count": 10,
+      "round_label": "第 1 轮",
+      "status": "needs_attention",
+      "human_review_html": "cases\\杨嘉宁\\第 1 轮\\择导结果\\human-review.html",
+      "attention": {
+        "code": "stage_output_missing",
+        "message": "该学生需求已入批量队列，但尚未有 workbook_rows/candidate_review_rows stage 可直接生成最终 Excel。"
+      }
+    },
+    {
+      "student_name": "刘弦歌",
+      "case_id": "刘弦歌-2026-04-26-cacba72c",
+      "case_dir": "cases\\刘弦歌\\未标明轮次\\择导结果",
+      "target_count": null,
+      "round_label": "未标明轮次",
+      "status": "needs_attention",
+      "human_review_html": "cases\\刘弦歌\\未标明轮次\\择导结果\\human-review.html",
+      "attention": {
+        "code": "stage_output_missing",
+        "message": "该学生需求已入批量队列，但尚未有 workbook_rows/candidate_review_rows stage 可直接生成最终 Excel。"
+      }
+    },
+    {
+      "student_name": "周炫",
+      "case_id": "周炫-2026-04-26-12f82c59",
+      "case_dir": "cases\\周炫\\第 1 轮\\择导结果",
+      "target_count": 13,
+      "round_label": "第 1 轮",
+      "status": "needs_attention",
+      "human_review_html": "cases\\周炫\\第 1 轮\\择导结果\\human-review.html",
+      "attention": {
+        "code": "stage_output_missing",
+        "message": "该学生需求已入批量队列，但尚未有 workbook_rows/candidate_review_rows stage 可直接生成最终 Excel。"
+      }
+    }
+  ],
+  "completed_count": 3,
+  "needs_attention_count": 6,
+  "index_html": "daily_runs\\2026-04-26\\index.html"
+}

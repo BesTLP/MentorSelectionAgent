@@ -1,0 +1,160 @@
+﻿{
+  "batch_id": "2026-04-26",
+  "date": "2026-04-26",
+  "generated_at": "2026-04-26T13:48:40+00:00",
+  "declared_student_count": null,
+  "parsed_student_count": 3,
+  "warnings": [],
+  "students": [
+    {
+      "student_name": "周宇",
+      "case_id": "周宇-2026-04-26-fd6a40d8",
+      "entry_year": "2027 Fall",
+      "degree_level": "PhD",
+      "countries_or_regions": [
+        "澳大利亚"
+      ],
+      "target_schools_text": "澳洲+美国各5位；（1）澳洲（3所，5位导师）：墨尔本大学、悉尼大学、昆士兰大学；美国（3所，5位导师）：学校不指定（us news 排名30-50的学校）",
+      "ranking_preference": "澳洲qs前100，usnews 前50",
+      "research_directions": "public finance（优先），公共经济学，税收政策；结合学生CV背景筛选",
+      "not_accepted": "/",
+      "interdisciplinary": "是；",
+      "target_count": 10,
+      "selection_round": {
+        "current_round": 1,
+        "round_label": "第 1 轮",
+        "raw": "第1轮择导"
+      },
+      "exclusion_policy": {
+        "avoid_previous_mentors": false,
+        "avoid_previous_schools": false,
+        "avoid_all_previous_mentor_rounds": false,
+        "mentor_rounds_to_avoid": [],
+        "mentor_round_labels_to_avoid": [],
+        "excluded_mentor_names": [],
+        "excluded_result_sources": [],
+        "missing_round_result_dirs": []
+      },
+      "hard_quotas": {
+        "schools": [],
+        "regions": [],
+        "directions": [],
+        "per_school": false
+      },
+      "hard_constraints": [
+        "scholarship_required"
+      ],
+      "soft_constraints": [],
+      "special_notes": [],
+      "user_seeded_mentors": [],
+      "business": {
+        "coordinator": "Jennifer",
+        "selection_type": "第1轮择导",
+        "deadline": "❌是否避开之前导师：无"
+      },
+      "risks": [],
+      "raw_text": "周宇\n【学生背景】\n1. 本科院校及专业：中南财经政法大学 税收学\n2. 本科均分/等级：90.65   （大三）\n3. 硕士院校及专业： 无\n4. 硕士均分/等级：无\n5.过往特殊情况（如挂科\n\n择导需求】第一轮筛选10位\n1、申请入学年份(entry year):  27fall\n2、意向国家: 美国和澳洲\n3、具体意向院校：澳洲+美国各5位；（1）澳洲（3所，5位导师）：墨尔本大学、悉尼大学、昆士兰大学；美国（3所，5位导师）：学校不指定（us news 排名30-50的学校）\n4、有无院校排名偏好：澳洲qs前100，usnews 前50\n5、专业范围: public finance（优先），公共经济学，税收政策；结合学生CV背景筛选\n6、不接受的学校/专业/地理位置:  /\n7、能否接受交叉学科: 是；\n8、是否理解根据实际情况，择导可能有所调整，保持沟通：是\n9、参考导师主页链接（如有），是否可纳入本次择导：/\n10、申请需求特殊情况：要全奖项目，要详细分别写出，mphil和phd的录取要求\n💁【业务详情】\n沟通与协调专员：Jennifer，择导类型：第1轮择导，择导个数10个，DDL：❌是否避开之前导师：无"
+    },
+    {
+      "student_name": "熊一锐",
+      "case_id": "熊一锐-2026-04-26-0d0ea4d4",
+      "entry_year": "2027",
+      "degree_level": "PhD",
+      "countries_or_regions": [
+        "香港",
+        "澳大利亚"
+      ],
+      "target_schools_text": "QS 200",
+      "ranking_preference": "港大",
+      "research_directions": "英国 澳洲 香港",
+      "not_accepted": "无",
+      "interdisciplinary": "否",
+      "target_count": 5,
+      "selection_round": {
+        "current_round": 2,
+        "round_label": "第 2 轮",
+        "raw": "第2 批择导(结算)"
+      },
+      "exclusion_policy": {
+        "avoid_previous_mentors": true,
+        "avoid_previous_schools": true,
+        "avoid_all_previous_mentor_rounds": true,
+        "mentor_rounds_to_avoid": [
+          1
+        ],
+        "mentor_round_labels_to_avoid": [
+          "第 1 轮"
+        ],
+        "excluded_mentor_names": [],
+        "excluded_result_sources": [],
+        "missing_round_result_dirs": []
+      },
+      "hard_quotas": {
+        "schools": [],
+        "regions": [],
+        "directions": [],
+        "per_school": false
+      },
+      "hard_constraints": [
+        "no_interdisciplinary"
+      ],
+      "soft_constraints": [],
+      "special_notes": [],
+      "user_seeded_mentors": [],
+      "business": {
+        "coordinator": "nina",
+        "selection_type": "第2 批择导(结算)",
+        "deadline": "（择导助理该交付的日期"
+      },
+      "risks": [],
+      "raw_text": "熊一锐\n1️⃣【学生背景】\n本科院校及专业：华南师范大学 美术学\n2. 本科均分/等级：3.4\n3. 硕士院校及专业：爱丁堡大学 插画\n4. 硕士均分/等级：pass\n📑是否有RP：有\n📑是否有CV:有\n📑是否有期刊发表：无\n📑本硕论文题目：\n\n1、申请入学年份（entry year）：2027 年\n2、意向国家：英国 香港 澳洲\n3、具体意向院校：QS 200\n4、有无院校排名偏好：港大\n5、专业范围：英国 澳洲 香港\n3.有无院校排名偏好：QS200\n4.专业范围：民俗艺术、文化身份、艺术疗愈、艺术教育、文化遗产保护、儿童艺术、插画、装置艺术\n6、❌不接受的学校：无\n    ❌不接受的专业:      ❌不接受的研究方向:\n    ❌不接受的院系部门:无\n    ❌不接受的地理位置:否\n7、能否接受交叉学科：否\n8、是否理解根据实际情况，择导可能有所调整，保持沟通：是\n9、❗参考导师主页链接及是否可以纳入本次择导：无\n10、择导特殊需求：（奖学金等情况）\n（1）必须要奖学金。\n（2）必须核对是否满足最低申请要求\n（3）只看2026年奖学金和入学还未截止的项目\n备注不考虑爱丁堡大学\n==================【以下内容不可以发给学生】==========================\n💁【业务详情】\n沟通与协调专员：nina，择导类型：第2 批择导(结算)，择导个数：5个，DDL：（择导助理该交付的日期，可能与学生约定的不一致！请注意）\n❌是否避开之前导师（请上传所有相关过往择导表并注明哪些导师需避开）：是\n❌是否避开之前院校（请上传所有相关过往择导表并注明哪些院校需避开）：避开爱丁堡"
+    },
+    {
+      "student_name": "王禹昕",
+      "case_id": "王禹昕-2026-04-26-d2fc2873",
+      "entry_year": "2027 Fall",
+      "degree_level": "PhD",
+      "countries_or_regions": [
+        "新西兰"
+      ],
+      "target_schools_text": "新西兰八大不筛aut，其余都需要筛",
+      "ranking_preference": "无",
+      "research_directions": "【RP题目=大国利益与治理危机：殖民政治与一战后大英帝国的重建】",
+      "not_accepted": "无",
+      "interdisciplinary": "能",
+      "target_count": 10,
+      "selection_round": {
+        "current_round": 2,
+        "round_label": "第 2 轮",
+        "raw": "二轮择导"
+      },
+      "exclusion_policy": {
+        "avoid_previous_mentors": false,
+        "avoid_previous_schools": false,
+        "avoid_all_previous_mentor_rounds": false,
+        "mentor_rounds_to_avoid": [],
+        "mentor_round_labels_to_avoid": [],
+        "excluded_mentor_names": [],
+        "excluded_result_sources": [],
+        "missing_round_result_dirs": []
+      },
+      "hard_quotas": {
+        "schools": [],
+        "regions": [],
+        "directions": [],
+        "per_school": false
+      },
+      "hard_constraints": [],
+      "soft_constraints": [],
+      "special_notes": [],
+      "user_seeded_mentors": [],
+      "business": {
+        "coordinator": "Alissia",
+        "selection_type": "二轮择导",
+        "deadline": "❌是否避开之前导师："
+      },
+      "risks": [],
+      "raw_text": "王禹昕\n1⃣【学生背景】\n🎓本科院校+专业+成绩：专科-南京工业职业技术大学+诺森比亚大学top up企业管理 二等一\n🎓硕士院校+专业+成绩:  伦敦大学伯贝克学院 历史学\n🗣语言能力(“有效”雅思/托福等):\n【其余背景（可简写，若提供CV）】\n1、是否有RP（如有，请附上原件）：无\n2、是否需要参考的已发表论文（如需，请附上原件）：\n3、是否有需要参考的实习、工作经历：\n\n【择导需求】\n1、申请年份（entry year）：27fall\n2、意向国家：新西兰\n3、具体意向院校：新西兰八大不筛aut，其余都需要筛\n4、有无院校排名偏好：无\n5、专业范围：【RP题目=大国利益与治理危机：殖民政治与一战后大英帝国的重建】\n6、❌不接受的学校/专业/地理位置：无\n7、是否有其他特殊需求：奖学金。\n8、能否接受交叉学科：能\n9、是否理解根据实际情况，择导可能有所调整，保持沟通：是=============================================================\n💁【业务详情】\n客户经理：Alissia，择导类型：二轮择导，择导个数：10，DDL：❌是否避开之前导师："
+    }
+  ]
+}

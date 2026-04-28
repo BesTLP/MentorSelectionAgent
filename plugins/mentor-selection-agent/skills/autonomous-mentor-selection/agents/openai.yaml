@@ -1,0 +1,4 @@
+interface:
+  display_name: "Autonomous Mentor Selection"
+  short_description: "Runs mentor selection without user confirmation while keeping hard quality gates"
+  default_prompt: "Use $autonomous-mentor-selection to run a mentor-selection case with AI-owned gate decisions."

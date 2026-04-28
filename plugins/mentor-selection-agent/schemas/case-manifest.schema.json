@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://internal.example.com/mentor-selection-agent/case-manifest.schema.json",
+  "title": "Mentor Selection Case Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "case_id",
+    "current_state",
+    "retry_count",
+    "artifacts",
+    "history"
+  ],
+  "properties": {
+    "case_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "current_state": {
+      "enum": [
+        "initialized",
+        "requirement_analysis",
+        "waiting_requirement_confirmation",
+        "candidate_pool",
+        "candidate_selection",
+        "source_evidence",
+        "selection_review",
+        "candidate_selection_retry",
+        "blocked",
+        "human_review",
+        "workbook_generation",
+        "completed",
+        "knowledge_update_proposed"
+      ]
+    },
+    "retry_count": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 2
+    },
+    "artifacts": {
+      "type": "object"
+    },
+    "history": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    }
+  }
+}

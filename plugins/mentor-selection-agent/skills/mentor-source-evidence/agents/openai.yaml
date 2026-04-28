@@ -1,0 +1,4 @@
+interface:
+  display_name: "Source Evidence"
+  short_description: "Extracts official evidence without unsafe summarization"
+  default_prompt: "Use $mentor-source-evidence to bind workbook fields to official evidence."

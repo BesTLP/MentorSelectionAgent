@@ -1,0 +1,20 @@
+{
+  "name": "mentor-selection-agent-marketplace",
+  "interface": {
+    "displayName": "Mentor Selection Agent"
+  },
+  "plugins": [
+    {
+      "name": "mentor-selection-agent",
+      "source": {
+        "source": "local",
+        "path": "./plugins/mentor-selection-agent"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

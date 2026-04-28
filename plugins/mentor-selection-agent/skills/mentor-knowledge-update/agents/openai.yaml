@@ -1,0 +1,4 @@
+interface:
+  display_name: "Knowledge Update"
+  short_description: "Proposes safe knowledge-base updates from human feedback"
+  default_prompt: "Use $mentor-knowledge-update after human feedback identifies an error."

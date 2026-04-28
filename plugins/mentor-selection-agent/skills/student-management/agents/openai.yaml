@@ -1,0 +1,4 @@
+interface:
+  display_name: "Student Management"
+  short_description: "Builds student history workbooks grouped by region and major"
+  default_prompt: "Use $student-management to rebuild student-management from historical result workbooks."

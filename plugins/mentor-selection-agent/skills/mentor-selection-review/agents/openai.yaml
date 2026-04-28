@@ -1,0 +1,4 @@
+interface:
+  display_name: "Selection Review"
+  short_description: "Applies hard gates to mentor selection results"
+  default_prompt: "Use $mentor-selection-review to review selected candidates."

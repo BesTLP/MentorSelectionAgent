@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "description": "Explicit major synonym map for mentor-management and student-management. Only aliases listed here are merged into the canonical major.",
+  "aliases": [
+    {
+      "canonical": "传播",
+      "aliases": [
+        "传播媒体",
+        "媒体媒介"
+      ]
+    },
+    {
+      "canonical": "教育",
+      "aliases": [
+        "教育学"
+      ]
+    },
+    {
+      "canonical": "艺术",
+      "aliases": [
+        "艺术学"
+      ]
+    },
+    {
+      "canonical": "音乐",
+      "aliases": [
+        "音乐学"
+      ]
+    }
+  ]
+}

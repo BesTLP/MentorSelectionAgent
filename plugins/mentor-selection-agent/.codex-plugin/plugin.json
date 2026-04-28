@@ -1,0 +1,78 @@
+{
+  "name": "mentor-selection-agent",
+  "version": "0.1.0",
+  "description": "Internal Codex plugin that wraps the mature mentor-selection-workbook-cn skill with staged review, evidence binding, and workflow gates.",
+  "author": {
+    "name": "Mentor Selection Team",
+    "email": "internal@example.com",
+    "url": "https://example.com"
+  },
+  "homepage": "https://example.com/mentor-selection-agent",
+  "repository": "internal-private-repository",
+  "license": "UNLICENSED",
+  "keywords": [
+    "mentor-selection",
+    "graduate-admissions",
+    "codex",
+    "workbook",
+    "browser-use",
+    "superpowers"
+  ],
+  "x-codex": {
+    "requiredPlugins": [
+      {
+        "name": "browser-use",
+        "provider": "openai-bundled",
+        "aliases": [
+          "@browser-use",
+          "Browser Use"
+        ],
+        "requiredFor": [
+          "official source navigation",
+          "mentor homepage verification",
+          "dynamic page inspection"
+        ],
+        "onMissing": "auto_install_or_block"
+      },
+      {
+        "name": "superpowers",
+        "provider": "openai-curated",
+        "aliases": [
+          "@superpowers",
+          "Superpowers"
+        ],
+        "requiredFor": [
+          "planning",
+          "test-driven changes",
+          "systematic debugging",
+          "verification before completion"
+        ],
+        "onMissing": "auto_install_or_block"
+      }
+    ]
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Mentor Selection Agent",
+    "shortDescription": "Automated staged mentor selection workflow for internal use.",
+    "longDescription": "Runs a staged Codex workflow around the mature mentor-selection-workbook-cn skill, which remains the core engine for official search, mentor selection, 13-column cell construction, template matching, and workbook generation. The plugin adds requirement analysis, evidence contracts, hard-gate review, human review packaging, and knowledge update proposals. This private plugin bundles internal tables and historical cases.",
+    "developerName": "Mentor Selection Team",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://example.com/mentor-selection-agent",
+    "privacyPolicyURL": "https://example.com/privacy",
+    "termsOfServiceURL": "https://example.com/terms",
+    "defaultPrompt": [
+      "启动一个新的择导 case",
+      "Use $autonomous-mentor-selection 运行 AI 自主全自动择导",
+      "Use $mentor-management 生成导师管理分类表",
+      "Use $student-management 生成学生历史分类表",
+      "校验择导阶段 JSON",
+      "生成逐导师人审包"
+    ],
+    "brandColor": "#2563EB"
+  }
+}

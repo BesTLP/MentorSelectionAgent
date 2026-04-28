@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mentor Selection Agent"
+  short_description: "Orchestrates the full staged mentor-selection workflow"
+  default_prompt: "Use $mentor-selection-agent to start or continue a mentor-selection case."

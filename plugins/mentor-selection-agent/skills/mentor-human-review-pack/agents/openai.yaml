@@ -1,0 +1,4 @@
+interface:
+  display_name: "Human Review Pack"
+  short_description: "Creates one-mentor-at-a-time review packages"
+  default_prompt: "Use $mentor-human-review-pack to prepare mentor review packages."
